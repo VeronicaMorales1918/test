@@ -1,0 +1,6 @@
+<%= form_with url: weather_show_path, method: :post do |form| %>
+  <%= form.label :zip_code, "Codigo postal:" %>
+  <%= form.text_field :zip_code %>
+  <%= form.submit "Buscar" %>
+<% end %>
+<p> <%= @weather%> </p>
